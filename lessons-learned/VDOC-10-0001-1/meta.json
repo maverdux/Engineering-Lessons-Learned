@@ -1,1 +1,7 @@
-Lessons Learned Meta Data
+{
+  "id": "VDOC-10-0001-1",
+  "title": "Your lesson title here",
+  "date": "2026-04-24",
+  "tags": ["PCB Design"],
+  "summary": "A one or two sentence summary shown on the lessons index page."
+}
